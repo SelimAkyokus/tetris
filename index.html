@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tetris</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <div class="canvas-wrap">
+      <canvas id="game" width="240" height="480"></canvas>
+      <div id="overlay" class="game-over hidden">
+        <p class="game-over-title">Game Over</p>
+        <p class="game-over-hint">Press R or click Restart</p>
+        <button id="restart-btn" type="button">Restart</button>
+      </div>
+    </div>
+    <aside class="panel">
+      <div class="stat">
+        <span class="stat-label">Score</span>
+        <span id="score" class="stat-value">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Lines</span>
+        <span id="lines" class="stat-value">0</span>
+      </div>
+      <h2 class="controls-title">Controls</h2>
+      <ul class="controls-list">
+        <li><kbd>←</kbd> <kbd>→</kbd> Move</li>
+        <li><kbd>↓</kbd> Soft drop</li>
+        <li><kbd>↑</kbd> Rotate</li>
+        <li><kbd>Space</kbd> Hard drop</li>
+        <li><kbd>R</kbd> Restart</li>
+      </ul>
+    </aside>
+  </div>
+  <script src="tetris.js" defer></script>
+</body>
+</html>

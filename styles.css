@@ -1,0 +1,131 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1a1a2e;
+  color: #eee;
+  font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+}
+
+.container {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+  padding: 1.5rem;
+}
+
+.canvas-wrap {
+  position: relative;
+}
+
+#game {
+  display: block;
+  background: #0f0f1a;
+  border: 3px solid #4a4a6a;
+  border-radius: 4px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.game-over {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  background: rgba(0, 0, 0, 0.75);
+  border-radius: 4px;
+}
+
+.game-over.hidden {
+  display: none;
+}
+
+.game-over-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #ff6b6b;
+}
+
+.game-over-hint {
+  font-size: 0.9rem;
+  color: #aaa;
+}
+
+#restart-btn {
+  margin-top: 0.5rem;
+  padding: 0.5rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1a1a2e;
+  background: #4ecdc4;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#restart-btn:hover {
+  background: #6ee7de;
+}
+
+.panel {
+  min-width: 160px;
+  padding: 1rem 0;
+}
+
+.stat {
+  margin-bottom: 1.25rem;
+}
+
+.stat-label {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #888;
+  margin-bottom: 0.25rem;
+}
+
+.stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: #4ecdc4;
+}
+
+.controls-title {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #888;
+  margin-bottom: 0.75rem;
+}
+
+.controls-list {
+  list-style: none;
+  font-size: 0.9rem;
+  line-height: 1.8;
+  color: #ccc;
+}
+
+kbd {
+  display: inline-block;
+  min-width: 1.5em;
+  padding: 0.1em 0.35em;
+  font-family: inherit;
+  font-size: 0.85em;
+  text-align: center;
+  background: #2a2a4a;
+  border: 1px solid #4a4a6a;
+  border-radius: 4px;
+}
